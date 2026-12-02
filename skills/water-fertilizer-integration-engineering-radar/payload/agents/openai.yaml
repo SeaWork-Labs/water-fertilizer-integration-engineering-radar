@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "水肥一体化工程招投标商机雷达"
+display_name_en: "Water-Fertilizer Integration Engineering Radar"
+short_description: "查询水肥一体化、滴灌施肥、首部管网及智能控制工程商机"
+description: "查询水肥一体化工程招采线索，按灌溉与施肥协同系统交付证据区分成套工程、待核验综合项目、设备服务与普通灌溉、单独农资及孤立单品噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $water-fertilizer-integration-engineering-radar 查询水肥一体化工程商机，并保留面积、作物、首部过滤施肥、灌溉管网、监测控制、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天水肥一体化工程项目，先看第1页。"
+  - "查新疆滴灌施肥、过滤混配和智能控制系统建设商机。"
+  - "分析近6个月水肥一体化工程中标线索，说明面积、系统范围和金额口径。"
+examples_en:
+  - "Find nationwide water-fertilizer integration engineering opportunities from the past 30 days, starting with page one."
+  - "Find drip fertigation, filtration, mixing and smart-control system projects in Xinjiang."
+  - "Analyze six months of water-fertilizer integration awards and state area, system scope and amount bases."
+interface:
+  display_name: "水肥一体化工程招投标商机雷达"
+  short_description: "查询水肥一体化、滴灌施肥、首部管网及智能控制工程商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $water-fertilizer-integration-engineering-radar 查询水肥一体化工程商机。"
